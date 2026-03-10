@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "662578968523",
+    "firebase_url": "https://to-do-list-6aba5-default-rtdb.firebaseio.com",
+    "project_id": "to-do-list-6aba5",
+    "storage_bucket": "to-do-list-6aba5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662578968523:android:243fc51b14f78ea028284e",
+        "android_client_info": {
+          "package_name": "com.example.todo_list"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "662578968523-g1tcbi9ddtgvc6oj5oubkif8vo1n13vo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.todo_list",
+            "certificate_hash": "440983d673f7e3092599b7331dc65f027d4ef5d6"
+          }
+        },
+        {
+          "client_id": "662578968523-7gk56nfpou06i6ipcqcfkr8a0heish7i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5HrgIKvgCrgilSawmPZtf2-3XficJHS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "662578968523-7gk56nfpou06i6ipcqcfkr8a0heish7i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
